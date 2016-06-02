@@ -1,3 +1,9 @@
 Wiki del Proyecto
 
 Este proyecto se implementará en C++ siguiendo las reglas de GNU.
+
+Indentación
+-----------
+
+Los archivos deberán estár indentados siguiendo las reglas GNU, 
+se recomiendo utilizar el comando: *indent*
