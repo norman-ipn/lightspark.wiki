@@ -1,1 +1,3 @@
 Wiki del Proyecto
+
+Este proyecto se implementará en C++ siguiendo las reglas de GNU.
